@@ -2,6 +2,98 @@ $responsiveCss = @'
     /* ==========================================================================
        AHI RESPONSIVE OVERRIDES (ISOLATED <= 1180PX — 1536PX DESKTOP UNCHANGED)
        ========================================================================== */
+    .btn-hero-primary {
+      background-color: #163865 !important;
+      color: #FFFFFF !important;
+      border: 1px solid rgba(255, 255, 255, 0.55) !important;
+      border-radius: 4px !important;
+      padding: 0 22px !important;
+      height: 44px !important;
+      font-size: 14px !important;
+      font-weight: 500 !important;
+      gap: 10px !important;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .btn-hero-primary::after {
+      content: '';
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: inline-block;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='5' y1='12' x2='19' y2='12'/%3E%3Cpolyline points='12 5 19 12 12 19'/%3E%3C/svg%3E");
+      transition: transform 0.2s ease;
+    }
+    .btn-hero-primary:hover {
+      background-color: #163865 !important;
+      color: #FFFFFF !important;
+      border-color: rgba(255, 255, 255, 0.85) !important;
+    }
+    .btn-hero-primary:hover::after {
+      transform: translateX(3px);
+    }
+    .btn-hero-secondary {
+      background: rgba(255, 255, 255, 0.14) !important;
+      backdrop-filter: blur(10px) !important;
+      -webkit-backdrop-filter: blur(10px) !important;
+      border: 1px solid rgba(255, 255, 255, 0.45) !important;
+      color: #FFFFFF !important;
+      border-radius: 4px !important;
+      padding: 0 22px !important;
+      height: 44px !important;
+      font-size: 14px !important;
+      font-weight: 500 !important;
+      gap: 10px !important;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+    .btn-hero-secondary::after {
+      content: '';
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: inline-block;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 18v-6a9 9 0 0 1 18 0v6'/%3E%3Cpath d='M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z'/%3E%3C/svg%3E");
+    }
+    .btn-hero-secondary:hover {
+      background: rgba(255, 255, 255, 0.24) !important;
+      border-color: rgba(255, 255, 255, 0.75) !important;
+      color: #FFFFFF !important;
+    }
+    .btn-arched-explore {
+      background-color: rgba(255, 255, 255, 0.09) !important;
+      color: #FFFFFF !important;
+      border: 1px solid rgba(255, 255, 255, 0.48) !important;
+      border-radius: 5px !important;
+      padding: 12px 24px !important;
+      font-size: 13.5px !important;
+      font-weight: 500 !important;
+      gap: 10px !important;
+    }
+    .btn-arched-explore:hover {
+      background-color: rgba(255, 255, 255, 0.18) !important;
+      border-color: #FFFFFF !important;
+      color: #FFFFFF !important;
+    }
+    .btn-arched-consult {
+      background-color: transparent !important;
+      color: #FFFFFF !important;
+      border: 1px solid rgba(255, 255, 255, 0.78) !important;
+      border-radius: 5px !important;
+      padding: 12px 24px !important;
+      font-size: 13.5px !important;
+      font-weight: 500 !important;
+      gap: 10px !important;
+    }
+    .btn-arched-consult:hover {
+      background-color: rgba(255, 255, 255, 0.12) !important;
+      border-color: #FFFFFF !important;
+      color: #FFFFFF !important;
+    }
     @media (max-width: 1180px) {
       .container {
         padding-left: 32px;
@@ -770,7 +862,7 @@ $responsiveCss = @'
         background-size: cover !important;
         background-position: left center !important;
         background-repeat: no-repeat !important;
-        background-color: #123663 !important;
+        background-color: #163865 !important;
       }
       .split-banner-card {
         grid-template-columns: 1fr !important;
