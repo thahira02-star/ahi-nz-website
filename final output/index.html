@@ -3126,7 +3126,7 @@
       background-color: #1EBE5D;
       transform: translateY(-1px);
     }
-                          /* ==========================================================================
+                                                                                                                                                                                                                                          /* ==========================================================================
        AHI RESPONSIVE OVERRIDES (ISOLATED <= 1180PX — 1536PX DESKTOP UNCHANGED)
        ========================================================================== */
     @media (max-width: 1180px) {
@@ -3161,6 +3161,85 @@
       .carousel-viewport,
       .equip-maintained-sec {
         overflow: hidden;
+      }
+      .arched-cta-inner {
+        padding: 0 32px !important;
+      }
+      .why-left-visual-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 280px !important;
+        height: 280px !important;
+        margin: 0 !important;
+      }
+      .why-right-stack {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 18px !important;
+      }
+      .why-feature-row-card.why-bento-wide {
+        grid-column: span 2 !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 20px !important;
+      }
+      .why-bento-wide .why-row-desc {
+        padding-left: 20px !important;
+        border-left: 1px solid #E2E8F0 !important;
+      }
+      .process-stepper-track {
+        display: block !important;
+      }
+      .process-stepper-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+      }
+      .case-study-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 22px !important;
+        align-items: stretch !important;
+      }
+      .case-study-card {
+        height: 100%;
+      }
+      .case-card-top {
+        height: 185px !important;
+        padding: 18px 20px !important;
+      }
+      .case-card-body {
+        padding: 18px 20px !important;
+      }
+    }
+
+    @media (min-width: 541px) and (max-width: 1180px) {
+      .case-study-carousel-wrapper {
+        position: relative;
+      }
+      .case-study-grid {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        gap: 20px !important;
+        align-items: stretch !important;
+      }
+      .case-study-grid::-webkit-scrollbar {
+        display: none;
+      }
+      .case-study-card {
+        flex: 0 0 calc((100% - 20px) / 2) !important;
+        min-width: 0;
+        scroll-snap-align: start;
+        height: auto !important;
+      }
+      .case-carousel-arrow {
+        display: flex !important;
+      }
+      .case-carousel-arrow.prev {
+        left: -16px !important;
+      }
+      .case-carousel-arrow.next {
+        right: -16px !important;
       }
     }
 
@@ -3207,17 +3286,111 @@
         height: auto;
         min-height: 440px;
         padding: 48px 0;
+        background-position: 62% top !important;
       }
       .hero-grid-2col {
         grid-template-columns: 1fr;
         gap: 28px;
+      }
+      .hero-heading {
+        font-size: 36px !important;
+        line-height: 1.18;
+      }
+      .hero-subtitle {
+        font-size: 16.5px !important;
+        line-height: 1.55;
+      }
+      .section-title-h2,
+      .what-is-heading,
+      .reasons-trust-title,
+      .how-it-works-title,
+      .industry-focus-title,
+      .form-panel-title,
+      .arched-cta-title,
+      .form-left-title,
+      .planned-handover-title,
+      .planned-benefits-title,
+      .planned-industries-title,
+      .add-benefits-title,
+      .process-title,
+      .partnership-title,
+      .pdm-savings-title,
+      .pdm-process-heading,
+      .calm-ops-title,
+      .case-study-headline,
+      .confidence-title,
+      .care-replica-heading,
+      .pillar-sec-title,
+      .options-sec-title {
+        font-size: 30px !important;
+        line-height: 1.24;
+      }
+      .section-lead-text,
+      .reasons-trust-subtitle,
+      .how-it-works-desc,
+      .industry-focus-subhead,
+      .form-panel-desc,
+      .arched-cta-desc,
+      .form-left-desc,
+      .planned-benefits-lead,
+      .planned-industries-subhead {
+        font-size: 15.5px !important;
+        line-height: 1.55;
+      }
+      .industry-card-heading {
+        font-size: 21px !important;
+      }
+      .services-header-row {
+        gap: 24px;
+      }
+      .services-view-all {
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .form-left-panel,
+      .form-right-panel {
+        padding: 36px 32px !important;
+      }
+      .form-contact-cluster {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 20px;
+        margin-bottom: 24px;
+        align-items: stretch;
+      }
+      .form-contact-row {
+        align-items: flex-start !important;
+        gap: 14px;
+        padding: 14px 16px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 10px;
+        box-sizing: border-box;
+      }
+      .form-icon-circle {
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .form-indicators-strip {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px 16px !important;
+        padding-top: 18px;
+        margin-top: 4px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .indicator-item {
+        justify-content: flex-start;
+        white-space: nowrap;
+        font-size: 13px;
       }
       .what-is-grid,
       .partnership-grid-2col,
       .why-maintain-grid-2col,
       .case-study-main-grid,
       .form-master-card,
-      .split-banner-card,
       .importance-banner,
       .industry-detail-card,
       .dashboard-split-layout {
@@ -3231,7 +3404,62 @@
       }
       .what-is-photo-wrapper img,
       .partnership-photo {
-        height: 320px;
+        height: auto;
+        max-height: 320px;
+        aspect-ratio: 16 / 10;
+        object-position: center top !important;
+      }
+      .planned-handover-media {
+        max-width: 640px;
+        width: 100%;
+        margin: 0 auto;
+        min-height: auto !important;
+        height: 320px !important;
+        overflow: hidden;
+      }
+      .planned-handover-img {
+        position: relative !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 15% !important;
+      }
+      .care-replica-container {
+        grid-template-columns: 1fr !important;
+        gap: 28px !important;
+      }
+      .care-replica-img-wrap {
+        max-width: 640px;
+        width: 100%;
+        margin: 0 auto;
+        min-height: auto !important;
+        height: 320px !important;
+      }
+      .care-replica-img {
+        position: relative !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 20% !important;
+      }
+      .care-replica-cards-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+      }
+      .options-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+      }
+      .options-preview-card {
+        order: -1;
+      }
+      .options-preview-img-wrap {
+        min-height: 240px !important;
+        padding: 28px 24px !important;
+      }
+      .options-sec-lead {
+        font-size: 15px !important;
+        line-height: 1.55;
       }
       .split-banner-wrap {
         width: 100%;
@@ -3239,26 +3467,59 @@
         right: auto;
         margin-left: 0;
         margin-right: 0;
+        background-image: url('Reference files/equipments-banner-bg-tablet.jpg') !important;
+        background-size: cover !important;
+        background-position: left center !important;
+      }
+      .split-banner-card {
+        grid-template-columns: 1.15fr 1fr !important;
+        height: auto !important;
+        min-height: 370px !important;
       }
       .split-banner-media {
-        min-height: 240px;
-        height: 260px;
+        min-height: 370px;
+        height: auto;
       }
       .split-banner-content {
-        padding: 36px 32px !important;
-        min-height: auto;
+        padding: 40px 28px 40px 8px !important;
+        min-height: 370px;
         height: auto;
+        background: transparent !important;
+      }
+      .split-banner-eyebrow {
+        font-size: 10.5px;
+        margin-bottom: 10px;
       }
       .split-banner-title {
         white-space: normal;
-        font-size: 24px;
+        font-size: 21px;
+        line-height: 1.24;
+        margin-bottom: 10px;
+      }
+      .split-banner-desc {
+        font-size: 12.5px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+        max-width: 100%;
+      }
+      .split-banner-chips-cluster {
+        gap: 6px;
+        margin-bottom: 18px;
+      }
+      .split-chip {
+        padding: 6px 11px;
+        font-size: 11.5px;
+      }
+      .split-banner-enquire-btn {
+        height: 40px;
+        padding: 0 22px;
+        font-size: 13px;
       }
       .services-grid-4col,
       .confidence-grid-8col,
       .pdm-savings-grid,
       .metrics-grid-4col,
       .pdm-process-grid,
-      .process-stepper-grid,
       .calm-ops-grid,
       .emergencies-grid-6col,
       .industries-grid-6col {
@@ -3286,11 +3547,61 @@
         gap: 28px;
       }
       .how-it-works-process::before,
-      .process-stepper-track,
       .pdm-process-connector-line {
         display: none;
       }
-      .reasons-grid-3col,
+      .process-stepper-wrap {
+        padding-top: 0 !important;
+      }
+      .process-stepper-track {
+        display: block !important;
+        position: absolute !important;
+        left: 23px !important;
+        right: auto !important;
+        top: 38px !important;
+        bottom: 38px !important;
+        width: 2px !important;
+        height: auto !important;
+        background-color: #CBD5E1 !important;
+      }
+      .process-stepper-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+      }
+      .process-step-item {
+        display: grid !important;
+        grid-template-columns: 48px minmax(0, 1fr) !important;
+        column-gap: 20px !important;
+        row-gap: 4px !important;
+        align-items: center !important;
+        text-align: left !important;
+        padding: 14px 16px 14px 0 !important;
+        border-bottom: 1px solid #F1F5F9;
+      }
+      .process-step-item:last-child {
+        border-bottom: none;
+      }
+      .step-circle-badge {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin-bottom: 0 !important;
+        align-self: center;
+      }
+      .step-name {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0 !important;
+      }
+      .step-summary {
+        grid-column: 2;
+        grid-row: 2;
+        max-width: 100% !important;
+      }
+      .reasons-grid-3col {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 24px;
+      }
       .offering-plans-grid,
       .process-stages-grid,
       .partnership-cards-3row {
@@ -3343,11 +3654,12 @@
         padding-right: 20px;
       }
       .hero-heading {
-        font-size: clamp(28px, 6vw, 34px);
+        font-size: 31px !important;
         line-height: 1.2;
       }
       .hero-subtitle {
-        font-size: 15.5px;
+        font-size: 15.5px !important;
+        line-height: 1.55;
       }
       .section-title-h2,
       .what-is-heading,
@@ -3357,13 +3669,51 @@
       .why-maintain-title,
       .offering-title,
       .planned-benefits-title,
-      .importance-showcase-title {
-        font-size: clamp(24px, 5vw, 28px) !important;
+      .importance-showcase-title,
+      .how-it-works-title,
+      .industry-focus-title,
+      .form-panel-title,
+      .arched-cta-title,
+      .form-left-title,
+      .planned-handover-title,
+      .planned-industries-title,
+      .add-benefits-title,
+      .process-title,
+      .pdm-savings-title,
+      .pdm-process-heading,
+      .calm-ops-title,
+      .case-study-headline,
+      .confidence-title,
+      .care-replica-heading,
+      .pillar-sec-title,
+      .options-sec-title {
+        font-size: 26px !important;
         line-height: 1.25;
+      }
+      .section-lead-text,
+      .reasons-trust-subtitle,
+      .how-it-works-desc,
+      .industry-focus-subhead,
+      .form-panel-desc,
+      .arched-cta-desc,
+      .form-left-desc,
+      .planned-benefits-lead,
+      .planned-industries-subhead {
+        font-size: 14.5px !important;
+        line-height: 1.55;
+      }
+      .industry-card-heading {
+        font-size: 20px !important;
       }
       .planned-benefits-grid,
       .pillar-grid {
         grid-template-columns: 1fr !important;
+      }
+      .pillar-title br {
+        display: none;
+      }
+      .pillar-desc {
+        max-width: 540px !important;
       }
       .dashboard-category-tabs,
       .facility-grid-3x2 {
@@ -3374,12 +3724,12 @@
         gap: 8px;
       }
       .footer-contact-grid {
-        grid-template-columns: 1fr !important;
-        gap: 16px;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 20px !important;
       }
       .footer-links-grid-left {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 24px 16px !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 28px 20px !important;
       }
       .footer-tier-2,
       .dealer-row,
@@ -3394,7 +3744,7 @@
       }
       .form-left-panel,
       .form-right-panel {
-        padding: 28px 20px;
+        padding: 32px 26px !important;
       }
       .ahi-chatbot-root {
         right: 16px;
@@ -3411,6 +3761,13 @@
       .equipment-dir-item {
         min-height: 250px !important;
         height: 250px !important;
+      }
+      .arched-cta-wrap {
+        border-radius: 36px 36px 0 0 !important;
+        padding: 48px 0 44px !important;
+      }
+      .arched-cta-inner {
+        padding: 0 20px !important;
       }
     }
 
@@ -3432,33 +3789,242 @@
       .pdm-savings-grid,
       .metrics-grid-4col,
       .pdm-process-grid,
-      .process-stepper-grid,
       .calm-ops-grid,
       .emergencies-grid-6col,
       .industries-grid-6col,
       .equipment-directory-matrix,
       .dashboard-category-tabs,
       .facility-grid-3x2,
-      .form-grid-2col {
+      .form-grid-2col,
+      .reasons-grid-3col {
         grid-template-columns: 1fr !important;
         gap: 16px;
+      }
+      .calm-ops-grid {
+        gap: 12px !important;
+      }
+      .calm-hero-card {
+        padding: 20px 18px !important;
+        gap: 14px !important;
+        height: auto !important;
+        min-height: 0 !important;
+      }
+      .calm-hero-top-row {
+        margin-bottom: 10px !important;
+        gap: 10px !important;
+      }
+      .calm-hero-icon {
+        width: 34px !important;
+        height: 34px !important;
+      }
+      .calm-hero-title {
+        font-size: 20px !important;
+        line-height: 1.25 !important;
+        margin-bottom: 6px !important;
+      }
+      .calm-hero-desc {
+        font-size: 13px !important;
+        line-height: 1.45 !important;
+      }
+      .calm-card {
+        padding: 18px 18px !important;
+        height: auto !important;
+        min-height: 0 !important;
+      }
+      .calm-card-icon {
+        width: 36px !important;
+        height: 36px !important;
+        margin-bottom: 10px !important;
+      }
+      .calm-card-title {
+        font-size: 16px !important;
+        margin-bottom: 5px !important;
+      }
+      .calm-card-desc {
+        font-size: 13px !important;
+        line-height: 1.45 !important;
       }
       .footer-links-grid-left {
         grid-template-columns: 1fr !important;
         gap: 20px !important;
       }
+      .footer-contact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+      }
+      .footer-tier-1 > * {
+        min-width: 0;
+      }
       .footer-parts-card {
-        padding: 24px 18px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+        padding: 22px 18px !important;
+        overflow: hidden;
+      }
+      .parts-card-header-row {
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .parts-card-title {
+        font-size: 15px;
+        line-height: 1.35;
+      }
+      .parts-logos-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 18px;
+        margin-bottom: 20px;
+      }
+      .carrier-logo-img {
+        height: 32px;
+        max-width: 100px;
+      }
+      .toshiba-logo-img {
+        height: 22px;
+        max-width: 96px;
+      }
+      .parts-totaline-logo-wrap {
+        height: 28px;
+        padding: 0 10px;
+      }
+      .parts-totaline-logo-text {
+        font-size: 13px;
+      }
+      .split-banner-wrap {
+        background-image: url('Reference files/equipments-banner-bg-mobile.jpg') !important;
+        background-size: cover !important;
+        background-position: left center !important;
+        background-repeat: no-repeat !important;
+        background-color: #123663 !important;
+      }
+      .split-banner-card {
+        grid-template-columns: 1fr !important;
+        height: auto !important;
+        min-height: 0 !important;
+      }
+      .split-banner-media {
+        display: none !important;
       }
       .split-banner-content {
-        padding: 28px 20px !important;
+        padding: 28px 20px 32px !important;
+        min-height: auto !important;
+        height: auto !important;
+        margin-top: 0 !important;
+        position: relative;
+        z-index: 2;
+        align-items: flex-start !important;
+        text-align: left !important;
+        background: rgba(16, 47, 88, 0.56) !important;
+      }
+      .split-banner-eyebrow {
+        font-size: 10.5px;
+        margin-bottom: 8px;
+      }
+      .split-banner-title {
+        font-size: 21px !important;
+        line-height: 1.25;
+        margin-bottom: 10px;
+      }
+      .split-banner-desc {
+        font-size: 13px;
+        line-height: 1.5;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 16px;
       }
       .split-banner-chips-cluster {
+        justify-content: flex-start !important;
+        align-self: flex-start !important;
         gap: 8px;
+        margin-bottom: 18px;
+      }
+      .split-chip {
+        padding: 6px 12px;
+        font-size: 12px;
+      }
+      .split-banner-enquire-btn {
+        height: 42px;
+        padding: 0 24px;
+        font-size: 13.5px;
       }
       .hero-section {
         padding: 36px 0;
-        min-height: auto;
+        min-height: 440px;
+        background-position: 56% top !important;
+      }
+      .hero-heading {
+        font-size: 26px !important;
+        line-height: 1.22;
+      }
+      .hero-subtitle {
+        font-size: 14.5px !important;
+        line-height: 1.55;
+      }
+      .section-eyebrow {
+        font-size: 11px !important;
+        letter-spacing: 0.1em;
+      }
+      .section-title-h2,
+      .what-is-heading,
+      .reasons-trust-title,
+      .importance-title,
+      .partnership-title,
+      .why-maintain-title,
+      .offering-title,
+      .planned-benefits-title,
+      .importance-showcase-title,
+      .how-it-works-title,
+      .industry-focus-title,
+      .form-panel-title,
+      .arched-cta-title,
+      .form-left-title,
+      .planned-handover-title,
+      .planned-industries-title,
+      .add-benefits-title,
+      .process-title,
+      .pdm-savings-title,
+      .pdm-process-heading,
+      .calm-ops-title,
+      .case-study-headline,
+      .confidence-title,
+      .care-replica-heading,
+      .pillar-sec-title,
+      .options-sec-title {
+        font-size: 23px !important;
+        line-height: 1.26;
+      }
+      .planned-handover-title br,
+      .partnership-title br {
+        display: none;
+      }
+      .partnership-title {
+        font-size: 22px !important;
+      }
+      .section-lead-text,
+      .reasons-trust-subtitle,
+      .how-it-works-desc,
+      .industry-focus-subhead,
+      .form-panel-desc,
+      .arched-cta-desc,
+      .form-left-desc,
+      .planned-benefits-lead,
+      .planned-industries-subhead {
+        font-size: 14px !important;
+        line-height: 1.55;
+      }
+      .industry-card-heading {
+        font-size: 18px !important;
+        line-height: 1.3;
+      }
+      .reasons-card-heading,
+      .emergency-card-title,
+      .service-card-title,
+      .hiw-step-title {
+        font-size: 16px !important;
+        line-height: 1.3;
       }
       .hero-cta-group,
       .hero-actions {
@@ -3476,7 +4042,71 @@
       }
       .what-is-photo-wrapper img,
       .partnership-photo {
-        height: 240px;
+        height: auto !important;
+        max-height: 240px;
+        aspect-ratio: 16 / 10;
+        object-position: center top !important;
+      }
+      .planned-handover-media {
+        max-width: 100%;
+        height: 220px !important;
+      }
+      .care-replica-img-wrap {
+        max-width: 100%;
+        height: 220px !important;
+      }
+      .care-replica-cards-container {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+        margin-bottom: 18px !important;
+      }
+      .care-replica-cards-container::before {
+        display: none !important;
+      }
+      .care-replica-card {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 14px !important;
+        padding: 14px 16px !important;
+      }
+      .care-replica-icon-box {
+        width: 40px !important;
+        height: 40px !important;
+        margin-bottom: 0 !important;
+      }
+      .care-replica-card-title {
+        font-size: 14.5px !important;
+      }
+      .care-replica-card-text {
+        font-size: 12.5px !important;
+        line-height: 1.4 !important;
+      }
+      .care-replica-heading br,
+      .care-replica-desc br {
+        display: none;
+      }
+      .btn-care-brochure {
+        width: 100%;
+        justify-content: center;
+      }
+      .options-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+      }
+      .options-preview-img-wrap {
+        min-height: 200px !important;
+        padding: 24px 18px !important;
+      }
+      .options-sec-lead {
+        font-size: 14px !important;
+        line-height: 1.55;
+      }
+      .opt-header {
+        padding: 14px 16px !important;
+        gap: 12px !important;
+      }
+      .opt-item.is-active .opt-body {
+        padding: 0 16px 16px 16px !important;
       }
       .industry-card-heading,
       .industry-point-item,
@@ -3492,6 +4122,129 @@
       }
       .equipment-item-title {
         font-size: 15.5px !important;
+      }
+      .hiw-timeline-track {
+        padding-left: 28px !important;
+      }
+      .hiw-card-wrapper::before {
+        left: -16px !important;
+      }
+      .hiw-step-card {
+        padding: 16px !important;
+        gap: 10px !important;
+      }
+      .hiw-step-left {
+        align-items: flex-start !important;
+        gap: 12px !important;
+        width: 100%;
+      }
+      .hiw-step-num {
+        font-size: 16px !important;
+        min-width: 22px !important;
+        line-height: 36px;
+      }
+      .hiw-step-icon-badge {
+        width: 36px !important;
+        height: 36px !important;
+      }
+      .hiw-step-badge {
+        margin-left: 82px !important;
+        font-size: 12.5px !important;
+        color: #163865 !important;
+        background: #EFF6FF !important;
+        padding: 4px 10px !important;
+        border-radius: 999px !important;
+      }
+      .arched-cta-wrap {
+        border-radius: 28px 28px 0 0 !important;
+        padding: 40px 0 36px !important;
+      }
+      .arched-cta-inner {
+        padding: 0 20px !important;
+      }
+      .arched-cta-btns {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+      .btn-arched-explore,
+      .btn-arched-consult {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+      .services-header-row {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      .services-view-all {
+        white-space: nowrap;
+      }
+      .form-left-panel,
+      .form-right-panel {
+        padding: 26px 20px !important;
+      }
+      .form-contact-cluster {
+        grid-template-columns: 1fr !important;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+      .form-indicators-strip {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        align-items: center !important;
+        gap: 8px !important;
+        padding-top: 14px !important;
+      }
+      .indicator-item {
+        display: inline-flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 5px !important;
+        font-size: 10px !important;
+        line-height: 1.25 !important;
+        white-space: normal !important;
+      }
+      .indicator-item svg {
+        width: 11px !important;
+        height: 11px !important;
+        flex-shrink: 0;
+      }
+      .form-submit-btn,
+      .btn-submit-form {
+        width: 100%;
+        justify-content: center;
+      }
+      .why-left-visual-card {
+        min-height: 260px !important;
+        height: auto !important;
+        padding-top: 90px;
+      }
+      .why-right-stack {
+        grid-template-columns: 1fr !important;
+      }
+      .why-feature-row-card.why-bento-wide {
+        grid-column: span 1 !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+      }
+      .why-bento-wide .why-row-desc {
+        padding-left: 0 !important;
+        border-left: none !important;
+      }
+      .case-study-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+      }
+      .case-card-top {
+        height: 170px !important;
+        padding: 16px !important;
+      }
+      .case-card-body {
+        padding: 16px !important;
       }
     }
 
@@ -4248,7 +5001,11 @@
        Layout: Full-width background image with seamless duotone navy blend
        ========================================================================== -->
   <section class="section-importance-showcase" id="importance-section" aria-label="The Importance of Fast, Efficient HVAC Repair">
-    <img src="Reference files/importance of fast,efficient hvac repair banner.png" alt="The Importance of Fast, Efficient HVAC Repair - 24/7 Nationwide Response" class="importance-banner-img" width="3072" height="822" loading="lazy">
+    <picture>
+      <source media="(max-width: 540px)" srcset="Reference%20files/emergency%20hvac%20mob%20size%20banner.png">
+      <source media="(max-width: 1180px)" srcset="Reference%20files/emergency%20hvac%20tab%20size%20banner.png">
+      <img src="Reference files/importance of fast,efficient hvac repair banner.png" alt="The Importance of Fast, Efficient HVAC Repair - 24/7 Nationwide Response" class="importance-banner-img" loading="lazy">
+    </picture>
   </section>
 
     <!-- ==========================================================================
