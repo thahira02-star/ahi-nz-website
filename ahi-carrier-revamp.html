@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AHI Carrier New Zealand | Energy-Efficient HVAC &amp; Heat Pumps</title>
+  <meta name="description" content="Authorised NZ distributor of Carrier and Toshiba HVAC systems since 1998. Backed by a 10-year warranty and 100+ dealers across New Zealand.">
+
+  <!-- Typography: Montserrat (AHI Carrier Design System TZ-AHI-DS-v1-10-26) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM TOKENS (TZ-AHI-DS-v1-10-26)
+       Minimal Enterprise Light Theme
+       ========================================================================== */
+    :root {
+      --ahi-primary: #163865;
+      --ahi-primary-hover: #22456e;
+      --ahi-primary-light: #355782;
+      --ahi-accent: #0284C7;
+      --ahi-accent-tint: #EFF6FF;
+      --ahi-secondary: #393a3b;
+      --ahi-body: #475569;
+      --ahi-muted: #64748B;
+      --ahi-heading: #0d0d0d;
+      --ahi-white: #ffffff;
+      --ahi-neutral: #f5f7fa;
+      --ahi-footer: #f3f3f3;
+      --ahi-border: #E2E8F0;
+      --ahi-error: #c73b3b;
+      --ahi-success: #059669;
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --radius-pill: 9999px;
+
+      --shadow-sm: 0 1px 3px rgba(16, 47, 88, 0.06);
+      --shadow-md: 0 8px 24px -4px rgba(16, 47, 88, 0.08);
+      --shadow-lg: 0 20px 40px -8px rgba(16, 47, 88, 0.14);
+
+      --font: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --container: 1200px;
+      --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ahi-secondary);
+      background-color: var(--ahi-white);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-neutral {
+      background-color: var(--ahi-neutral);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ahi-accent);
+      margin-bottom: 8px;
+    }
+
+    h2.section-title {
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--ahi-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      font-size: 15px;
+      color: var(--ahi-muted);
+      margin-top: 8px;
+      max-width: 560px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--ahi-primary);
+      color: var(--ahi-white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--ahi-primary-hover);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-secondary {
+      background-color: var(--ahi-white);
+      color: var(--ahi-primary);
+      border-color: var(--ahi-border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ahi-primary);
+      background-color: var(--ahi-accent-tint);
+    }
+
+    .btn-ghost {
+      background-color: rgba(255, 255, 255, 0.14);
+      color: var(--ahi-white);
+      border-color: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-ghost:hover {
+      background-color: rgba(255, 255, 255, 0.24);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 13px;
+    }
+
+    /* ==========================================================================
+       HEADER & NAVIGATION (Sticky, Clean White Bar, Accessible Mobile Toggle)
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--ahi-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 20px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-link img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ahi-secondary);
+      transition: color var(--transition);
+      padding: 6px 0;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ahi-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--ahi-border);
+      background: var(--ahi-white);
+      color: var(--ahi-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition);
+    }
+
+    .icon-btn:hover {
+      border-color: var(--ahi-primary);
+      color: var(--ahi-primary);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--ahi-border);
+      background: var(--ahi-white);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 0;
+      font-size: 15px;
+      font-weight: 500;
+      border-bottom: 1px solid var(--ahi-neutral);
+    }
+
+    /* ==========================================================================
+       HERO SECTION (Focused Single Hero — High Contrast, Zero Carousel Bloat)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background: linear-gradient(125deg, #0d2342 0%, #163865 55%, #1d4982 100%);
+      color: var(--ahi-white);
+      padding: 64px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: #7DD3FC;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      color: #E2E8F0;
+      max-width: 520px;
+      margin-bottom: 28px;
+      font-weight: 400;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .metric-val {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ahi-white);
+    }
+
+    .metric-lbl {
+      font-size: 12px;
+      color: #CBD5E1;
+      margin-top: 2px;
+    }
+
+    .hero-visual-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-visual-card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .hero-card-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      background: rgba(13, 35, 66, 0.92);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card-caption strong {
+      display: block;
+      font-size: 14px;
+      color: var(--ahi-white);
+    }
+
+    .hero-card-caption span {
+      font-size: 12px;
+      color: #CBD5E1;
+    }
+
+    /* ==========================================================================
+       AUTHORISED BRAND & WARRANTY STRIP
+       ========================================================================== */
+    .trust-strip {
+      background: var(--ahi-white);
+      border-bottom: 1px solid var(--ahi-border);
+      padding: 24px 0;
+    }
+
+    .trust-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logos {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logos-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ahi-muted);
+    }
+
+    .brand-logos img {
+      height: 28px;
+      width: auto;
+      object-fit: contain;
+      filter: grayscale(15%);
+      transition: filter var(--transition);
+    }
+
+    .brand-logos img:hover {
+      filter: grayscale(0%);
+    }
+
+    .warranty-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--ahi-accent-tint);
+      border: 1px solid #BFDBFE;
+      color: var(--ahi-primary);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       PRODUCT EXPLORER (Interactive Filter + Spec Pills + Direct Quote)
+       ========================================================================== */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--ahi-border);
+      background: var(--ahi-white);
+      color: var(--ahi-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      transition: all var(--transition);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--ahi-primary);
+    }
+
+    .filter-pill.active {
+      background: var(--ahi-primary);
+      color: var(--ahi-white);
+      border-color: var(--ahi-primary);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all var(--transition);
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: #CBD5E1;
+    }
+
+    .product-thumb {
+      position: relative;
+      height: 190px;
+      background: var(--ahi-neutral);
+      overflow: hidden;
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(22, 56, 101, 0.9);
+      color: var(--ahi-white);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-body h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+      margin-bottom: 6px;
+    }
+
+    .product-body p {
+      font-size: 13.5px;
+      color: var(--ahi-body);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .spec-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .spec-chip {
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: var(--radius-sm);
+      background: var(--ahi-neutral);
+      color: var(--ahi-secondary);
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--ahi-neutral);
+    }
+
+    .product-actions .btn {
+      flex: 1;
+    }
+
+    /* ==========================================================================
+       COMMERCIAL & NZ PROJECTS SHOWCASE (Visual Grid)
+       ========================================================================== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .project-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      height: 280px;
+      border: 1px solid var(--ahi-border);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .project-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .project-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(13, 35, 66, 0.08) 20%, rgba(13, 35, 66, 0.88) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+      color: var(--ahi-white);
+    }
+
+    .project-overlay span {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #7DD3FC;
+      margin-bottom: 4px;
+    }
+
+    .project-overlay h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .project-overlay p {
+      font-size: 13px;
+      color: #E2E8F0;
+    }
+
+    /* Service Links Strip */
+    .service-strip {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .service-link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+      transition: all var(--transition);
+    }
+
+    .service-link-card:hover {
+      border-color: var(--ahi-primary);
+      background: var(--ahi-accent-tint);
+    }
+
+    /* ==========================================================================
+       SUSTAINABILITY PILLARS (Compact 4-Card Visual Row)
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--ahi-accent-tint);
+      color: var(--ahi-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .pillar-card h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+      margin-bottom: 6px;
+    }
+
+    .pillar-card p {
+      font-size: 13px;
+      color: var(--ahi-body);
+    }
+
+    /* ==========================================================================
+       INTERACTIVE NZ DEALER FINDER (Clean Data, Zero Broken White Gap)
+       ========================================================================== */
+    .dealer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .dealer-card {
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .dealer-region {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ahi-accent);
+    }
+
+    .dealer-card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+    }
+
+    .dealer-meta {
+      font-size: 13px;
+      color: var(--ahi-body);
+    }
+
+    .dealer-phone {
+      margin-top: auto;
+      padding-top: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ==========================================================================
+       RESOURCES / GUIDES (Chronological, Clean Thumbnails)
+       ========================================================================== */
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .guide-card {
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guide-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .guide-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guide-date {
+      font-size: 12px;
+      color: var(--ahi-muted);
+      margin-bottom: 6px;
+    }
+
+    .guide-body h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ahi-primary);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .guide-body p {
+      font-size: 13.5px;
+      color: var(--ahi-body);
+    }
+
+    /* ==========================================================================
+       SMART QUOTE SECTION (2-Column: Reassurance + Qualified Form)
+       ========================================================================== */
+    .quote-wrapper {
+      background: var(--ahi-white);
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-aside {
+      background: var(--ahi-primary);
+      color: var(--ahi-white);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .quote-aside h2 {
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .quote-aside p {
+      font-size: 14px;
+      color: #CBD5E1;
+    }
+
+    .quote-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .quote-steps li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 13.5px;
+      color: #E2E8F0;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--ahi-white);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .quote-form {
+      padding: 40px;
+    }
+
+    .type-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .type-btn {
+      padding: 10px 14px;
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-sm);
+      background: var(--ahi-neutral);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ahi-secondary);
+      transition: all var(--transition);
+    }
+
+    .type-btn.active {
+      background: var(--ahi-accent-tint);
+      border-color: var(--ahi-primary);
+      color: var(--ahi-primary);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ahi-secondary);
+    }
+
+    .form-group input,
+    .form-group select {
+      height: 42px;
+      padding: 0 12px;
+      border: 1px solid var(--ahi-border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ahi-secondary);
+      background: var(--ahi-white);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--ahi-primary);
+      box-shadow: 0 0 0 3px rgba(22, 56, 101, 0.1);
+    }
+
+    .form-status {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: #ECFDF5;
+      color: #065F46;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: none;
+    }
+
+    .form-status.show {
+      display: block;
+    }
+
+    /* ==========================================================================
+       FOOTER (Clean 4-Column Light Grey Footer, Valid Links, © 2026)
+       ========================================================================== */
+    .site-footer {
+      background: var(--ahi-footer);
+      border-top: 1px solid var(--ahi-border);
+      padding: 56px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--ahi-border);
+    }
+
+    .footer-brand img {
+      height: 34px;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      color: var(--ahi-muted);
+      max-width: 280px;
+    }
+
+    .footer-col h4 {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ahi-primary);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .footer-col a {
+      font-size: 13.5px;
+      color: var(--ahi-body);
+    }
+
+    .footer-col a:hover {
+      color: var(--ahi-primary);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-top: 24px;
+      font-size: 12.5px;
+      color: var(--ahi-muted);
+    }
+
+    /* ==========================================================================
+       SEARCH MODAL
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 35, 66, 0.55);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 80px 16px 24px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .search-modal {
+      width: 100%;
+      max-width: 560px;
+      background: var(--ahi-white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .search-input-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--ahi-border);
+    }
+
+    .search-input-row input {
+      flex: 1;
+      border: none;
+      font-family: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .search-results {
+      max-height: 300px;
+      overflow-y: auto;
+      padding: 8px;
+    }
+
+    .search-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+    }
+
+    .search-item:hover {
+      background: var(--ahi-neutral);
+    }
+
+    .search-item span {
+      font-size: 12px;
+      color: var(--ahi-muted);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .quote-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .product-grid,
+      .projects-grid,
+      .dealer-grid,
+      .guides-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links,
+      .header-cta-desktop {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .product-grid,
+      .projects-grid,
+      .pillars-grid,
+      .dealer-grid,
+      .guides-grid,
+      .service-strip,
+      .footer-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 44px 0 52px;
+      }
+
+      .hero-visual-card img {
+        height: 240px;
+      }
+
+      .quote-aside,
+      .quote-form {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="AHI Carrier New Zealand Home">
+        <img src="Reference files/ahi carrier logo.png" alt="AHI Carrier New Zealand">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#commercial">Commercial</a></li>
+          <li><a href="#sustainability">Sustainability</a></li>
+          <li><a href="#dealers">Find a Dealer</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Search products and pages">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <a href="#quote" class="btn btn-primary btn-sm header-cta-desktop">Request a Free Quote</a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#products">Products</a>
+      <a href="#commercial">Commercial &amp; Service</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#dealers">Find a Dealer</a>
+      <a href="#guides">Guides</a>
+      <a href="#quote" class="btn btn-primary" style="margin-top:16px; text-align:center;">Request a Free Quote</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         FOCUSED HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Authorised NZ Distributor · Carrier &amp; Toshiba
+          </div>
+          <h1>Smart, Quiet Climate Comfort for <span>NZ Homes &amp; Business</span></h1>
+          <p class="hero-lead">Energy-efficient heat pumps, ducted systems, and commercial HVAC backed by a 10-year residential warranty.</p>
+          <div class="hero-cta">
+            <a href="#quote" class="btn btn-primary" style="background:#ffffff; color:#163865;">Request a Free Quote</a>
+            <a href="#products" class="btn btn-ghost">Explore Heat Pumps</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">10 Years</div>
+              <div class="metric-lbl">Parts &amp; Labour Warranty</div>
+            </div>
+            <div>
+              <div class="metric-val">100+</div>
+              <div class="metric-lbl">Authorised NZ Dealers</div>
+            </div>
+            <div>
+              <div class="metric-val">Since 1998</div>
+              <div class="metric-lbl">Trusted Across NZ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <img src="Reference files/planned-hvac-handover.jpg" alt="AHI Carrier HVAC engineer inspecting modern climate control system">
+          <div class="hero-card-caption">
+            <div>
+              <strong>The AMBI by Carrier</strong>
+              <span>Whisper Quiet · AI Energy Saving · Air Purification</span>
+            </div>
+            <a href="#quote" onclick="selectQuoteProduct('The AMBI by Carrier')" class="btn btn-sm" style="background:#7DD3FC; color:#0d2342;">Quote Unit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AUTHORISED BRANDS & 10-YEAR WARRANTY STRIP
+         ==================================================================== -->
+    <section class="trust-strip" aria-label="Authorised Brands and Warranty">
+      <div class="container trust-strip-inner">
+        <div class="brand-logos">
+          <span class="brand-logos-label">Official NZ Partners</span>
+          <img src="Reference files/carrier-logo 3 (3).png" alt="Carrier">
+          <img src="Reference files/Toshiba_logo.svg (1).png" alt="Toshiba">
+          <img src="Reference files/totaline logo.png" alt="Totaline">
+        </div>
+        <div class="warranty-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          10-Year Warranty on Residential Heat Pumps
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PRODUCT EXPLORER (Replaces Dead-End PDFs with Real Models & Specs)
+         ==================================================================== -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Product Range</span>
+            <h2 class="section-title">Climate Solutions Built for NZ</h2>
+            <p class="section-sub">Filter by category to compare systems and request a tailored dealer quote.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter products by category">
+            <button type="button" class="filter-pill active" data-filter="all">All Systems</button>
+            <button type="button" class="filter-pill" data-filter="residential">Residential</button>
+            <button type="button" class="filter-pill" data-filter="hot-water">Hot Water &amp; Air</button>
+            <button type="button" class="filter-pill" data-filter="commercial">Commercial</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Card 1 -->
+          <article class="product-card" data-category="residential">
+            <div class="product-thumb">
+              <img src="Reference files/preventative-hero-clean.jpg" alt="The AMBI by Carrier High Wall Heat Pump">
+              <span class="product-tag">Carrier · Flagship</span>
+            </div>
+            <div class="product-body">
+              <h3>The AMBI by Carrier</h3>
+              <p>Next-gen high-wall heat pump with AI energy optimisation and built-in air purification.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">Whisper Quiet</span>
+                <span class="spec-chip">Wi-Fi Built-in</span>
+                <span class="spec-chip">10-Yr Warranty</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('The AMBI by Carrier')" class="btn btn-primary btn-sm">Request Quote</a>
+                <a href="https://ahi-carrier.co.nz/pages/ambibrochure" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Brochure</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-category="residential">
+            <div class="product-thumb">
+              <img src="Reference files/preventative-service-1.jpg" alt="Toshiba Haori & Shorai Edge Split Systems">
+              <span class="product-tag">Toshiba · High Wall</span>
+            </div>
+            <div class="product-body">
+              <h3>Haori, Shorai Edge &amp; Seiya</h3>
+              <p>Designer fabric finishes (Haori) and ultra-efficient R-32 inverter comfort for Kiwi living spaces.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">R-32 Refrigerant</span>
+                <span class="spec-chip">Customisable</span>
+                <span class="spec-chip">10-Yr Warranty</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('Split System High Wall (Toshiba / Carrier)')" class="btn btn-primary btn-sm">Request Quote</a>
+                <a href="https://ahi-carrier.co.nz/pages/product/split-system-heat-pumps" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Models</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-category="residential">
+            <div class="product-thumb">
+              <img src="Reference files/planned hvac section 1 image.png" alt="Ducted & Multi Split Whole-Home Systems">
+              <span class="product-tag">Whole-Home</span>
+            </div>
+            <div class="product-body">
+              <h3>Ducted &amp; Multi-Split</h3>
+              <p>Discreet zoned heating and cooling for multiple rooms from a single outdoor condenser.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">Multi-Zone</span>
+                <span class="spec-chip">Concealed Grille</span>
+                <span class="spec-chip">Smart Zoning</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('Ducted / Multi-Split System')" class="btn btn-primary btn-sm">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-category="residential">
+            <div class="product-thumb">
+              <img src="Reference files/preventative-service-2.jpg" alt="Floor Console Heat Pump">
+              <span class="product-tag">Residential</span>
+            </div>
+            <div class="product-body">
+              <h3>Floor Console &amp; Allure Plus</h3>
+              <p>Low-wall warmth ideal for replacing older fireplaces or fitting beneath windows.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">Dual Airflow</span>
+                <span class="spec-chip">Compact Fit</span>
+                <span class="spec-chip">10-Yr Warranty</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('Floor Console Heat Pump')" class="btn btn-primary btn-sm">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card" data-category="hot-water">
+            <div class="product-thumb">
+              <img src="Reference files/preventative-service-4.jpg" alt="Hot Water Heat Pump & Ventilation">
+              <span class="product-tag">Eco · Hot Water</span>
+            </div>
+            <div class="product-body">
+              <h3>Hot Water &amp; Ventilation</h3>
+              <p>Sustainable heat pump water heating and balanced fresh-air ventilation for drier, healthier homes.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">Low Running Cost</span>
+                <span class="spec-chip">Healthy Air</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('Hot Water Heat Pump / Ventilation')" class="btn btn-primary btn-sm">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card" data-category="commercial">
+            <div class="product-thumb">
+              <img src="Reference files/chiller-plantroom.jpg" alt="Commercial HVAC & Light Commercial Systems">
+              <span class="product-tag">Commercial NZ</span>
+            </div>
+            <div class="product-body">
+              <h3>Light Commercial &amp; Chillers</h3>
+              <p>VRF, cassette, chiller plant, and 24/7 preventative maintenance for NZ commercial buildings.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">VRF &amp; Chillers</span>
+                <span class="spec-chip">24/7 NZ Support</span>
+              </div>
+              <div class="product-actions">
+                <a href="#quote" onclick="selectQuoteProduct('Commercial HVAC / Chiller')" class="btn btn-primary btn-sm">Request Quote</a>
+                <a href="chiller-maintenance.html" class="btn btn-secondary btn-sm">Service Plans</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         COMMERCIAL & NZ CASE STUDIES (Visual Showcase + Local Service Links)
+         ==================================================================== -->
+    <section id="commercial" class="section section-neutral">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Commercial &amp; Maintenance</span>
+            <h2 class="section-title">Proven Across New Zealand</h2>
+            <p class="section-sub">From healthcare facilities to universities, we support mission-critical HVAC nationwide.</p>
+          </div>
+          <a href="index.html" class="btn btn-secondary btn-sm">24/7 Emergency HVAC</a>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <img src="Reference files/auckland-city-hospital_.webp" alt="Auckland City Hospital HVAC Infrastructure">
+            <div class="project-overlay">
+              <span>Healthcare · Auckland</span>
+              <h3>Critical Air &amp; Chiller Reliability</h3>
+              <p>High-uptime climate control engineered for clinical environments.</p>
+            </div>
+          </div>
+          <div class="project-card">
+            <img src="Reference files/University in Christchurch.jpeg" alt="University Campus in Christchurch">
+            <div class="project-overlay">
+              <span>Education · Christchurch</span>
+              <h3>Campus Energy Optimisation</h3>
+              <p>Planned maintenance and seasonal efficiency tuning across campus.</p>
+            </div>
+          </div>
+          <div class="project-card">
+            <img src="Reference files/wellington image.jpeg" alt="Wellington Commercial CBD">
+            <div class="project-overlay">
+              <span>Commercial · Wellington</span>
+              <h3>Multi-Site Plant Support</h3>
+              <p>Predictive diagnostics and rapid engineer response across the CBD.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-strip" aria-label="Commercial HVAC Service Pages">
+          <a href="chiller-maintenance.html" class="service-link-card">Chiller Maintenance <span>&rarr;</span></a>
+          <a href="planned-hvac-maintenance.html" class="service-link-card">Planned HVAC <span>&rarr;</span></a>
+          <a href="preventative-maintenance.html" class="service-link-card">Preventative Care <span>&rarr;</span></a>
+          <a href="predictive-maintenance.html" class="service-link-card">Predictive HVAC <span>&rarr;</span></a>
+          <a href="index.html" class="service-link-card">Emergency Repair <span>&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SUSTAINABILITY PILLARS
+         ==================================================================== -->
+    <section id="sustainability" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Net Zero 2050</span>
+            <h2 class="section-title">A Vision for a Sustainable Future</h2>
+            <p class="section-sub">Reducing greenhouse gas emissions across our value chain with low-GWP R-32 and inverter tech.</p>
+          </div>
+          <a href="#products" class="btn btn-secondary btn-sm" onclick="filterProducts('hot-water')">Explore Eco Systems</a>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Lower Operating Costs</h3>
+            <p>High-efficiency inverter compressors cut power bills across winter and summer.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Smaller Carbon Footprint</h3>
+            <p>Transitioning to low-GWP R-32 refrigerants and net-zero aligned operations.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+            </div>
+            <h3>Healthier Indoor Air</h3>
+            <p>Multi-stage filtration and balanced ventilation for drier, cleaner NZ homes.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            </div>
+            <h3>Circularity &amp; Longevity</h3>
+            <p>Durable hardware backed by a 10-year warranty and nationwide Totaline parts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE NZ DEALER FINDER
+         ==================================================================== -->
+    <section id="dealers" class="section section-neutral">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">100+ Dealers Across NZ</span>
+            <h2 class="section-title">Find Your Local Authorised Dealer</h2>
+            <p class="section-sub">Certified Carrier &amp; Toshiba installers and AHI Carrier regional support hubs.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter dealers by region">
+            <button type="button" class="filter-pill active" data-region="all">All NZ</button>
+            <button type="button" class="filter-pill" data-region="auckland">Auckland</button>
+            <button type="button" class="filter-pill" data-region="waikato">Waikato / Bay</button>
+            <button type="button" class="filter-pill" data-region="wellington">Wellington</button>
+            <button type="button" class="filter-pill" data-region="south">South Island</button>
+          </div>
+        </div>
+
+        <div class="dealer-grid" id="dealerGrid">
+          <div class="dealer-card" data-region="auckland">
+            <span class="dealer-region">Auckland · Support Hub</span>
+            <h3>AHI Carrier Auckland HQ &amp; Totaline</h3>
+            <p class="dealer-meta">Residential, Commercial &amp; Genuine Spare Parts</p>
+            <a href="tel:093556730" class="dealer-phone">09 355 6730</a>
+          </div>
+          <div class="dealer-card" data-region="waikato">
+            <span class="dealer-region">Waikato · Hamilton</span>
+            <h3>Authorised Waikato Installer Network</h3>
+            <p class="dealer-meta">High Wall, Ducted &amp; Commercial Heat Pumps</p>
+            <a href="#quote" onclick="selectQuoteCity('Hamilton')" class="dealer-phone">Book Local Assessment &rarr;</a>
+          </div>
+          <div class="dealer-card" data-region="waikato">
+            <span class="dealer-region">Hawke's Bay · Napier</span>
+            <h3>AHI Carrier Napier Sales &amp; Support</h3>
+            <p class="dealer-meta">Regional Sales, Warranty &amp; Dealer Support</p>
+            <a href="mailto:napier.sales@ahi-carrier.co.nz" class="dealer-phone">napier.sales@ahi-carrier.co.nz</a>
+          </div>
+          <div class="dealer-card" data-region="wellington">
+            <span class="dealer-region">Wellington · Lower North</span>
+            <h3>Authorised Wellington Dealer Network</h3>
+            <p class="dealer-meta">Home Comfort, Multi-Split &amp; Commercial Service</p>
+            <a href="#quote" onclick="selectQuoteCity('Wellington')" class="dealer-phone">Book Local Assessment &rarr;</a>
+          </div>
+          <div class="dealer-card" data-region="south">
+            <span class="dealer-region">Canterbury · Christchurch</span>
+            <h3>AHI Carrier Christchurch Branch</h3>
+            <p class="dealer-meta">South Island Commercial &amp; Residential Support</p>
+            <a href="#quote" onclick="selectQuoteCity('Christchurch')" class="dealer-phone">Request Christchurch Quote &rarr;</a>
+          </div>
+          <div class="dealer-card" data-region="south">
+            <span class="dealer-region">Otago · Dunedin</span>
+            <h3>Authorised Otago &amp; Totaline Network</h3>
+            <p class="dealer-meta">Cold-Climate Heat Pumps &amp; Parts Supply</p>
+            <a href="#quote" onclick="selectQuoteCity('Dunedin')" class="dealer-phone">Book Local Assessment &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BUYING GUIDES (Chronological, Clean Visuals, Zero Watermarks)
+         ==================================================================== -->
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Resources &amp; Guides</span>
+            <h2 class="section-title">Heat Pump Buying Guides</h2>
+            <p class="section-sub">Practical advice for choosing, sizing, and running your system efficiently.</p>
+          </div>
+        </div>
+
+        <div class="guides-grid">
+          <article class="guide-card">
+            <img src="Reference files/industry-hospitality.jpg" alt="Modern living room with efficient heat pump">
+            <div class="guide-body">
+              <span class="guide-date">17 January 2026</span>
+              <h3>Cool Your Home with Carrier or Toshiba</h3>
+              <p>Comfort that's kinder to the planet with high-efficiency R-32 inverter technology.</p>
+            </div>
+          </article>
+          <article class="guide-card">
+            <img src="Reference files/preventative-service-3.jpg" alt="Heat pump system styles">
+            <div class="guide-body">
+              <span class="guide-date">2 June 2025</span>
+              <h3>How to Choose a Unit That Suits You</h3>
+              <p>Comparing high-wall, floor console, and ducted options for Kiwi floor plans.</p>
+            </div>
+          </article>
+          <article class="guide-card">
+            <img src="Reference files/optimised performance.png" alt="Smart energy management">
+            <div class="guide-body">
+              <span class="guide-date">29 May 2025</span>
+              <h3>Efficiency and Affordability</h3>
+              <p>Simple ways to run your heat pump smarter and keep winter power costs down.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SMART REQUEST A FREE QUOTE & CONTACT SECTION
+         ==================================================================== -->
+    <section id="quote" class="section section-neutral">
+      <div class="container">
+        <div class="quote-wrapper">
+          <div class="quote-aside">
+            <div>
+              <span class="kicker" style="color:#7DD3FC;">Free Site Assessment</span>
+              <h2>Request a Free Quote</h2>
+              <p>Tell us what you need and we'll connect you with an authorised AHI Carrier dealer near you.</p>
+            </div>
+
+            <ul class="quote-steps">
+              <li>
+                <span class="step-num">1</span>
+                <span><strong>Matched locally:</strong> Assigned to a certified NZ dealer in your city.</span>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <span><strong>Right-sized advice:</strong> Free on-site kW sizing and placement check.</span>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <span><strong>10-Year Peace of Mind:</strong> Backed by Carrier &amp; Toshiba NZ warranty.</span>
+              </li>
+            </ul>
+
+            <div style="font-size:13px; color:#CBD5E1; border-top:1px solid rgba(255,255,255,0.16); padding-top:16px;">
+              <strong>Customer Care &amp; Warranty:</strong><br>
+              <a href="mailto:customer.services@ahi-carrier.co.nz" style="color:#ffffff; text-decoration:underline;">customer.services@ahi-carrier.co.nz</a> · <a href="mailto:warranty.rlc@ahi-carrier.co.nz" style="color:#ffffff; text-decoration:underline;">warranty.rlc@ahi-carrier.co.nz</a>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quoteForm">
+            <div class="type-toggle" role="group" aria-label="Property type">
+              <button type="button" class="type-btn active" data-type="Residential">Residential Home</button>
+              <button type="button" class="type-btn" data-type="Commercial">Commercial / Business</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" required placeholder="e.g. Sarah">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" required placeholder="e.g. Thompson">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" required placeholder="021 000 0000">
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" required placeholder="you@example.co.nz">
+              </div>
+              <div class="form-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" required placeholder="Auckland, Wellington...">
+              </div>
+              <div class="form-group">
+                <label for="postcode">Postal Code *</label>
+                <input type="text" id="postcode" required placeholder="e.g. 1010">
+              </div>
+              <div class="form-group full">
+                <label for="productInterest">System Interest</label>
+                <select id="productInterest">
+                  <option value="The AMBI by Carrier">The AMBI by Carrier (High Wall)</option>
+                  <option value="Split System High Wall (Toshiba / Carrier)">Split System High Wall (Toshiba / Carrier)</option>
+                  <option value="Ducted / Multi-Split System">Ducted / Multi-Split System</option>
+                  <option value="Floor Console Heat Pump">Floor Console Heat Pump</option>
+                  <option value="Hot Water Heat Pump / Ventilation">Hot Water Heat Pump / Ventilation</option>
+                  <option value="Commercial HVAC / Chiller">Commercial HVAC / Chiller</option>
+                  <option value="Not sure — please advise">Not sure — please advise</option>
+                </select>
+              </div>
+              <div class="form-group full" style="margin-top:6px;">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Submit Quote Request</button>
+              </div>
+            </div>
+
+            <div class="form-status" id="quoteStatus" role="status" aria-live="polite">
+              Thank you! Your quote request has been prepared for your local AHI Carrier NZ dealer.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="Reference files/ahi carrier logo.png" alt="AHI Carrier New Zealand">
+          <p>Authorised New Zealand distributor of Carrier and Toshiba HVAC products since 1998.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#products">High Wall Heat Pumps</a></li>
+            <li><a href="#products">Ducted &amp; Multi-Split</a></li>
+            <li><a href="#products">Hot Water &amp; Ventilation</a></li>
+            <li><a href="#commercial">Commercial HVAC</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="https://ahi-carrier.co.nz/pages/about-us" target="_blank" rel="noopener">About AHI Carrier NZ</a></li>
+            <li><a href="#sustainability">Sustainability</a></li>
+            <li><a href="https://ahi-carrier.co.nz/pages/warranty" target="_blank" rel="noopener">10-Year Warranty</a></li>
+            <li><a href="https://totaline.co.nz/" target="_blank" rel="noopener">Totaline Spare Parts</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#dealers">Find a Dealer</a></li>
+            <li><a href="#quote">Request a Free Quote</a></li>
+            <li><a href="index.html">24/7 Emergency HVAC</a></li>
+            <li><a href="https://www.youtube.com/@ahicarriernewzealand6458" target="_blank" rel="noopener">YouTube Channel</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 AHI Carrier New Zealand. All rights reserved.</span>
+        <span>Authorised Distributor of Carrier &amp; Toshiba HVAC Products NZ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       SEARCH MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-label="Search AHI Carrier NZ">
+    <div class="search-modal">
+      <div class="search-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="Search heat pumps, chillers, dealers, warranty...">
+        <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.toggle('open');
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Product Category Filtering
+    const productPills = document.querySelectorAll('[data-filter]');
+    const productCards = document.querySelectorAll('#productGrid .product-card');
+    function filterProducts(category) {
+      productPills.forEach(p => p.classList.toggle('active', p.dataset.filter === category));
+      productCards.forEach(card => {
+        const show = category === 'all' || card.dataset.category === category;
+        card.style.display = show ? 'flex' : 'none';
+      });
+    }
+    productPills.forEach(pill => {
+      pill.addEventListener('click', () => filterProducts(pill.dataset.filter));
+    });
+
+    // Dealer Region Filtering
+    const dealerPills = document.querySelectorAll('[data-region]');
+    const dealerCards = document.querySelectorAll('#dealerGrid .dealer-card');
+    dealerPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const region = pill.dataset.region;
+        dealerPills.forEach(p => p.classList.toggle('active', p === pill));
+        dealerCards.forEach(card => {
+          const show = region === 'all' || card.dataset.region === region;
+          card.style.display = show ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Quote Form Helpers
+    function selectQuoteProduct(productName) {
+      const select = document.getElementById('productInterest');
+      for (const opt of select.options) {
+        if (opt.value === productName) {
+          select.value = productName;
+          break;
+        }
+      }
+    }
+
+    function selectQuoteCity(cityName) {
+      document.getElementById('city').value = cityName;
+    }
+
+    document.querySelectorAll('.type-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.type-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    document.getElementById('quoteForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const status = document.getElementById('quoteStatus');
+      const product = document.getElementById('productInterest').value;
+      const city = document.getElementById('city').value || 'your area';
+      status.textContent = `Quote request received for ${product} in ${city}. An authorised AHI Carrier NZ dealer will be in touch.`;
+      status.classList.add('show');
+    });
+
+    // Global Search Modal
+    const searchItems = [
+      { title: 'The AMBI by Carrier', cat: 'High Wall Heat Pump', href: '#products' },
+      { title: 'Toshiba Haori, Shorai Edge & Seiya', cat: 'Split Systems', href: '#products' },
+      { title: 'Ducted & Multi-Split Systems', cat: 'Whole-Home HVAC', href: '#products' },
+      { title: 'Hot Water & Ventilation', cat: 'Eco Solutions', href: '#products' },
+      { title: 'Chiller Maintenance', cat: 'Commercial Service', href: 'chiller-maintenance.html' },
+      { title: '24/7 Emergency HVAC Repair', cat: 'Commercial Service', href: 'index.html' },
+      { title: 'Find an Authorised NZ Dealer', cat: '100+ Dealers', href: '#dealers' },
+      { title: 'Request a Free Quote', cat: 'Site Assessment', href: '#quote' }
+    ];
+
+    const searchModal = document.getElementById('searchModal');
+    const searchInput = document.getElementById('searchInput');
+    const searchResults = document.getElementById('searchResults');
+
+    function renderSearch(query = '') {
+      const q = query.trim().toLowerCase();
+      const matches = searchItems.filter(i => i.title.toLowerCase().includes(q) || i.cat.toLowerCase().includes(q));
+      searchResults.innerHTML = matches.length
+        ? matches.map(m => `<a class="search-item" href="${m.href}" onclick="closeSearch()"><strong>${m.title}</strong><span>${m.cat}</span></a>`).join('')
+        : '<div class="search-item"><span>No matching products or pages found.</span></div>';
+    }
+
+    function closeSearch() {
+      searchModal.classList.remove('open');
+    }
+
+    document.getElementById('openSearchBtn').addEventListener('click', () => {
+      searchModal.classList.add('open');
+      renderSearch('');
+      setTimeout(() => searchInput.focus(), 50);
+    });
+    document.getElementById('closeSearchBtn').addEventListener('click', closeSearch);
+    searchModal.addEventListener('click', (e) => {
+      if (e.target === searchModal) closeSearch();
+    });
+    searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && searchModal.classList.contains('open')) {
+        e.preventDefault();
+        closeSearch();
+      }
+    });
+  </script>
+</body>
+</html>

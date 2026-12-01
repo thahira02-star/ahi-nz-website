@@ -94,6 +94,9 @@ $responsiveCss = @'
       border-color: #FFFFFF !important;
       color: #FFFFFF !important;
     }
+    .service-card-link:hover {
+      color: #163865 !important;
+    }
     @media (max-width: 1180px) {
       .container {
         padding-left: 32px;

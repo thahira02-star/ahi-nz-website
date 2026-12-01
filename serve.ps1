@@ -25,7 +25,7 @@ try {
         if ($path -eq '/' -or [string]::IsNullOrEmpty($path)) {
             $path = '/index.html'
         }
-        $path = $path.Split('?')[0].TrimStart('/').Replace('/', [System.IO.Path]::DirectorySeparatorChar)
+        $path = [System.Uri]::UnescapeDataString($path.Split('?')[0]).TrimStart('/').Replace('/', [System.IO.Path]::DirectorySeparatorChar)
         $targetFile = Join-Path $dir $path
 
         if (Test-Path $targetFile -PathType Leaf) {
@@ -39,6 +39,8 @@ try {
                 '.png'  { 'image/png' }
                 '.jpg'  { 'image/jpeg' }
                 '.jpeg' { 'image/jpeg' }
+                '.webp' { 'image/webp' }
+                '.avif' { 'image/avif' }
                 '.svg'  { 'image/svg+xml' }
                 default { 'application/octet-stream' }
             }
