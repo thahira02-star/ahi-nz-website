@@ -97,6 +97,82 @@ $responsiveCss = @'
     .service-card-link:hover {
       color: #163865 !important;
     }
+    @keyframes industryCardFade {
+      from { opacity: 0.65; transform: translateY(4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .industry-detail-card.is-active {
+      animation: industryCardFade 0.35s ease;
+    }
+    @media (min-width: 1181px) {
+      h2 {
+        font-size: 34px !important;
+      }
+    }
+    @media (min-width: 961px) {
+      .industry-detail-card {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        align-items: stretch !important;
+      }
+      .industry-photo-col {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+      }
+      .industry-panel-img {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        object-fit: cover !important;
+      }
+      .industry-info-col {
+        padding: 0 40px !important;
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+      }
+      .industry-card-eyebrow {
+        font-size: 13px !important;
+        font-weight: 500 !important;
+        color: #64748B !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        margin-bottom: 6px !important;
+      }
+      .industry-card-heading {
+        font-size: 24px !important;
+        font-weight: 600 !important;
+        color: #0D0D0D !important;
+        margin-bottom: 10px !important;
+      }
+      .industry-card-desc {
+        font-size: 13.5px !important;
+        line-height: 1.55 !important;
+        color: #64748B !important;
+        margin-bottom: 18px !important;
+      }
+      .industry-points-list {
+        gap: 10px !important;
+        margin-bottom: 22px !important;
+      }
+      .industry-point-item {
+        font-size: 13.5px !important;
+        color: #393A3B !important;
+        gap: 10px !important;
+      }
+      .btn-industry-cta {
+        height: 42px !important;
+        padding: 0 22px !important;
+        background-color: #163865 !important;
+        color: #FFFFFF !important;
+        border-radius: 6px !important;
+        font-size: 13.5px !important;
+        font-weight: 600 !important;
+        width: auto !important;
+      }
+    }
     @media (max-width: 1180px) {
       .container {
         padding-left: 32px;
@@ -767,6 +843,10 @@ $responsiveCss = @'
       .reasons-grid-3col {
         grid-template-columns: 1fr !important;
         gap: 16px;
+      }
+      .what-is-list {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
       }
       .calm-ops-grid {
         gap: 12px !important;

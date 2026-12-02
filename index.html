@@ -40,7 +40,7 @@
 
       /* Surfaces & Neutrals (Light Theme) */
       --ahi-white: #ffffff;
-      --ahi-neutral-bg: #F5F7FA;
+      --ahi-neutral-bg: #F8FAFC;
       --ahi-surface-alt: #f1f5f9;
       --ahi-form-wrapper: #F3F4F5;
       --ahi-footer-bg: #F3F3F3;
@@ -914,14 +914,15 @@
 
     .what-is-grid {
       display: grid;
-      grid-template-columns: 650px 1fr;
-      gap: 48px;
-      align-items: center;
+      grid-template-columns: 520px 1fr;
+      gap: 44px;
+      align-items: stretch;
     }
 
     .what-is-photo-wrapper {
       width: 100%;
-      max-width: 650px;
+      max-width: 520px;
+      height: 100%;
       border-radius: 5px;
       overflow: hidden;
       box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
@@ -930,7 +931,8 @@
 
     .what-is-photo-wrapper img {
       width: 100%;
-      height: 400px;
+      height: 100%;
+      min-height: 400px;
       object-fit: cover;
       object-position: center 20%;
       display: block;
@@ -947,47 +949,72 @@
       color: var(--ahi-text-heading);
       line-height: 1.25;
       letter-spacing: -0.015em;
-      margin-bottom: 26px;
+      margin-bottom: 12px;
+    }
+
+    .what-is-caption {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ahi-text-body);
+      margin: 0 0 22px 0;
+      max-width: 560px;
     }
 
     .what-is-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      margin-bottom: 32px;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding: 0;
+      width: 100%;
     }
 
     .what-is-list-item {
+      width: 100%;
+      box-sizing: border-box;
       display: flex;
-      align-items: flex-start;
-      gap: 14px;
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 14px;
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .what-is-list-item:hover {
+      box-shadow: 0 8px 20px rgba(22, 56, 101, 0.10);
+      transform: translateY(-2px);
     }
 
     .check-circle-blue {
-      width: 26px;
-      height: 26px;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       background-color: #163865;
-      display: flex;
+      color: #FFFFFF;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      margin-top: 2px;
     }
 
     .check-circle-blue svg {
-      width: 13px;
-      height: 13px;
-      color: var(--ahi-white);
+      width: 16px;
+      height: 16px;
+      color: #FFFFFF;
+      stroke: #FFFFFF;
     }
 
     .what-is-list-text {
-      font-size: 15px;
-      line-height: 1.55;
-      color: var(--ahi-text-secondary);
+      font-size: 13px;
+      line-height: 1.35;
+      color: #334155;
       font-weight: 500;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .btn-enquire-now {
@@ -1667,10 +1694,74 @@
 
     .reasons-photo-wrap {
       width: 100%;
-      height: 200px;
+      height: 250px;
       overflow: hidden;
       position: relative;
       background-color: #F1F5F9;
+    }
+
+        .reasons-placeholder-wrap {
+      background-color: #F5F7FA;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 18px 18px;
+      border-bottom: 1.5px dashed #94A3B8;
+      height: 250px;
+      padding: 20px 18px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .reasons-placeholder-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      color: #163865;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+      margin-bottom: 4px;
+      flex-shrink: 0;
+    }
+
+    .reasons-placeholder-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #163865;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .reasons-placeholder-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      color: #64748B;
+      line-height: 1.4;
+      max-width: 280px;
+      margin: 0;
+    }
+
+    .reasons-placeholder-pill {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 4px 12px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #334155;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
     }
 
     .reasons-card-photo {
@@ -1681,7 +1772,71 @@
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .reasons-card:hover .reasons-card-photo {
+    .reasons-card:hover     .reasons-placeholder-wrap {
+      background-color: #F5F7FA;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 18px 18px;
+      border-bottom: 1.5px dashed #94A3B8;
+      height: 250px;
+      padding: 20px 18px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .reasons-placeholder-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      color: #163865;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+      margin-bottom: 4px;
+      flex-shrink: 0;
+    }
+
+    .reasons-placeholder-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #163865;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .reasons-placeholder-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      color: #64748B;
+      line-height: 1.4;
+      max-width: 280px;
+      margin: 0;
+    }
+
+    .reasons-placeholder-pill {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 4px 12px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #334155;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+
+    .reasons-card-photo {
       transform: scale(1.04);
     }
 
@@ -1734,41 +1889,55 @@
       line-height: 1.25;
     }
 
-    .reasons-checklist {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin: 0;
-      padding: 0;
+        .reasons-card:hover {
+      background-color: #163865;
+      border-color: #163865;
+      box-shadow: 0 12px 28px rgba(22, 56, 101, 0.22);
+      transform: translateY(-4px);
     }
 
-    .reasons-check-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      font-size: 14px;
-      line-height: 1.5;
-      color: #475569;
-      font-weight: 500;
+    .reasons-card:hover .reasons-card-content {
+      background-color: #163865;
     }
 
-    .reasons-check-bullet {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background-color: #EFF6FF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
+    .reasons-card:hover .reasons-card-heading {
+      color: #FFFFFF;
     }
 
-    .reasons-check-bullet svg {
-      width: 11px;
-      height: 11px;
+    .reasons-card:hover .reasons-card-caption {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .reasons-card:hover .reasons-icon-box {
+      background-color: #FFFFFF;
+      border: 1px solid #FFFFFF;
+      color: #163865;
+    }
+
+    .reasons-card:hover .reasons-icon-box svg {
       stroke: #163865;
+    }
+
+    .reasons-card:hover .reasons-placeholder-wrap {
+      background-color: #22456E;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+      border-bottom-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .reasons-card:hover .reasons-placeholder-kicker {
+      color: #FFFFFF;
+    }
+
+    .reasons-card:hover .reasons-placeholder-title {
+      color: rgba(255, 255, 255, 0.82);
+    }
+    .reasons-card-caption {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #475569;
+      font-weight: 400;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -3126,7 +3295,7 @@
       background-color: #1EBE5D;
       transform: translateY(-1px);
     }
-                                                                                                                                                                                                                                                      /* ==========================================================================
+                                                                                                                                                                                                                                                                                              /* ==========================================================================
        AHI RESPONSIVE OVERRIDES (ISOLATED <= 1180PX — 1536PX DESKTOP UNCHANGED)
        ========================================================================== */
     .btn-hero-primary {
@@ -3223,6 +3392,85 @@
     }
     .service-card-link:hover {
       color: #163865 !important;
+    }
+    @keyframes industryCardFade {
+      0%   { opacity: 0; transform: translateX(14px) scale(0.985); }
+      100% { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    .industry-detail-card.is-active {
+      animation: industryCardFade 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .industry-tab-chip, .industry-tab-pill {
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @media (min-width: 1181px) {
+      h2 {
+        font-size: 34px !important;
+      }
+    }
+    @media (min-width: 961px) {
+      .industry-detail-card {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        align-items: stretch !important;
+      }
+      .industry-photo-col {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+      }
+      .industry-panel-img {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        object-fit: cover !important;
+      }
+      .industry-info-col {
+        padding: 0 40px !important;
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+      }
+      .industry-card-eyebrow {
+        font-size: 13px !important;
+        font-weight: 500 !important;
+        color: #64748B !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        margin-bottom: 6px !important;
+      }
+      .industry-card-heading {
+        font-size: 24px !important;
+        font-weight: 600 !important;
+        color: #0D0D0D !important;
+        margin-bottom: 10px !important;
+      }
+      .industry-card-desc {
+        font-size: 13.5px !important;
+        line-height: 1.55 !important;
+        color: #64748B !important;
+        margin-bottom: 18px !important;
+      }
+      .industry-points-list {
+        gap: 10px !important;
+        margin-bottom: 22px !important;
+      }
+      .industry-point-item {
+        font-size: 13.5px !important;
+        color: #393A3B !important;
+        gap: 10px !important;
+      }
+      .btn-industry-cta {
+        height: 42px !important;
+        padding: 0 22px !important;
+        background-color: #163865 !important;
+        color: #FFFFFF !important;
+        border-radius: 6px !important;
+        font-size: 13.5px !important;
+        font-weight: 600 !important;
+        width: auto !important;
+      }
     }
     @media (max-width: 1180px) {
       .container {
@@ -3894,6 +4142,10 @@
       .reasons-grid-3col {
         grid-template-columns: 1fr !important;
         gap: 16px;
+      }
+      .what-is-list {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
       }
       .calm-ops-grid {
         gap: 12px !important;
@@ -4830,29 +5082,30 @@
         <div class="what-is-content">
           <span class="section-eyebrow what-is-kicker">WHAT IS EMERGENCY HVAC REPAIR</span>
           <h2 id="what-is-heading" class="what-is-heading">What is Emergency HVAC Repair?</h2>
+          <p class="what-is-caption">Rapid-response emergency HVAC repair restores critical commercial heating and cooling systems quickly across New Zealand.</p>
 
           <ul class="what-is-list">
             <li class="what-is-list-item">
               <span class="check-circle-blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
               </span>
               <span class="what-is-list-text">AHI Carrier Service offers nationwide commercial HVAC system repairs.</span>
             </li>
             <li class="what-is-list-item">
               <span class="check-circle-blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
               </span>
               <span class="what-is-list-text">Nationwide engineers providing rapid emergency and planned repair work.</span>
             </li>
             <li class="what-is-list-item">
               <span class="check-circle-blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
               </span>
               <span class="what-is-list-text">Extensive technical expertise minimizing commercial plant downtime.</span>
             </li>
             <li class="what-is-list-item">
               <span class="check-circle-blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
               </span>
               <span class="what-is-list-text">Fast, efficient repair response providing complete peace of mind.</span>
             </li>
@@ -4885,8 +5138,13 @@
         
         <!-- Pillar 1: Trust -->
         <article class="reasons-card">
-          <div class="reasons-photo-wrap">
-            <img src="Reference files/trust.png" alt="AHI Carrier certified technician servicing commercial equipment" class="reasons-card-photo" loading="lazy">
+          <div class="reasons-photo-wrap reasons-placeholder-wrap">
+            <div class="reasons-placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            </div>
+            <span class="reasons-placeholder-kicker">Trust Visual</span>
+            <p class="reasons-placeholder-title">Certified technician servicing commercial equipment</p>
+            <span class="reasons-placeholder-pill">Image Placeholder &bull; 800 &times; 250px</span>
           </div>
           
           <div class="reasons-card-content">
@@ -4900,33 +5158,19 @@
               <h3 class="reasons-card-heading">Trust</h3>
             </div>
 
-            <ul class="reasons-checklist">
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Professional teams for complex work</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Minimal disruption, fastest turnaround</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>High quality and value for money</span>
-              </li>
-            </ul>
+            <p class="reasons-card-caption">Certified teams delivering fast, reliable HVAC work with minimal disruption.</p>
           </div>
         </article>
 
         <!-- Pillar 2: Flexibility -->
         <article class="reasons-card">
-          <div class="reasons-photo-wrap">
-            <img src="Reference files/flexibility.png" alt="Auckland skyline representing nationwide New Zealand network" class="reasons-card-photo" loading="lazy">
+          <div class="reasons-photo-wrap reasons-placeholder-wrap">
+            <div class="reasons-placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            </div>
+            <span class="reasons-placeholder-kicker">Flexibility Visual</span>
+            <p class="reasons-placeholder-title">Nationwide New Zealand HVAC service network</p>
+            <span class="reasons-placeholder-pill">Image Placeholder &bull; 800 &times; 250px</span>
           </div>
           
           <div class="reasons-card-content">
@@ -4941,33 +5185,19 @@
               <h3 class="reasons-card-heading">Flexibility</h3>
             </div>
 
-            <ul class="reasons-checklist">
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>All HVAC systems and manufacturers</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Nationwide network, available 24/7/365</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Tailored to any scale or job size</span>
-              </li>
-            </ul>
+            <p class="reasons-card-caption">24/7/365 nationwide service for all HVAC systems, tailored to any facility.</p>
           </div>
         </article>
 
         <!-- Pillar 3: Optimised Performance -->
         <article class="reasons-card">
-          <div class="reasons-photo-wrap">
-            <img src="Reference files/optimised performance.png" alt="Engineer inspecting BMS diagnostic touchscreen in facility plant room" class="reasons-card-photo" loading="lazy">
+          <div class="reasons-photo-wrap reasons-placeholder-wrap">
+            <div class="reasons-placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            </div>
+            <span class="reasons-placeholder-kicker">Optimised Performance Visual</span>
+            <p class="reasons-placeholder-title">Engineer inspecting BMS diagnostic touchscreen</p>
+            <span class="reasons-placeholder-pill">Image Placeholder &bull; 800 &times; 250px</span>
           </div>
           
           <div class="reasons-card-content">
@@ -4981,26 +5211,7 @@
               <h3 class="reasons-card-heading">Optimised Performance</h3>
             </div>
 
-            <ul class="reasons-checklist">
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Improves efficiency and overall systems</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Qualified engineers offer technical advice</span>
-              </li>
-              <li class="reasons-check-item">
-                <span class="reasons-check-bullet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                </span>
-                <span>Proactive care prevents future failures</span>
-              </li>
-            </ul>
+            <p class="reasons-card-caption">Qualified engineers boosting system efficiency with proactive care and advice.</p>
           </div>
         </article>
 
@@ -5178,241 +5389,195 @@
        SECTION 07 · INDUSTRIES WE SUPPORT (LIGHT THEME)
        Spacing: Exactly 40px vertical spacing
        ========================================================================== -->
-  <section class="section-industries" aria-labelledby="industries-heading">
-    <div class="container">
-      <div class="industry-focus-header">
-        <span class="section-eyebrow industries-kicker">WHERE IT APPLIES</span>
-        <h2 id="industries-heading" class="industry-focus-title">Industries We Support Across New Zealand</h2>
-        <p class="industry-focus-subhead">Delivering emergency HVAC repair tailored to the operational demands, compliance criteria, and uptime requirements of essential commercial and industrial sectors.</p>
-      </div>
+      <section class="section-industries" aria-labelledby="industries-heading">
+      <div class="container">
+        <div class="industry-focus-header">
+          <span class="section-eyebrow industries-kicker">WHERE IT APPLIES</span>
+          <h2 id="industries-heading" class="industry-focus-title">Industries We Support Across New Zealand</h2>
+          <p class="industry-focus-subhead">Delivering emergency HVAC repair tailored to the operational demands, compliance criteria, and uptime requirements of essential commercial and industrial sectors.</p>
+        </div>
 
-      <!-- Industry Filter Pill Tabs -->
-      <div class="industry-tabs-nav" role="tablist" aria-label="Industries Supported">
-        <button type="button" class="industry-pill-tab is-active" data-target="panel-healthcare" role="tab" aria-selected="true">Healthcare</button>
-        <button type="button" class="industry-pill-tab" data-target="panel-datacentres" role="tab" aria-selected="false">Data Centres</button>
-        <button type="button" class="industry-pill-tab" data-target="panel-manufacturing" role="tab" aria-selected="false">Manufacturing</button>
-        <button type="button" class="industry-pill-tab" data-target="panel-commercial" role="tab" aria-selected="false">Commercial Buildings</button>
-        <button type="button" class="industry-pill-tab" data-target="panel-hospitality" role="tab" aria-selected="false">Hospitality</button>
-        <button type="button" class="industry-pill-tab" data-target="panel-retail" role="tab" aria-selected="false">Retail &amp; Malls</button>
-      </div>
+        <!-- Industry Filter Pill Tabs -->
+        <div class="industry-tabs-nav" role="tablist" aria-label="Industries Supported">
+          <button type="button" class="industry-pill-tab is-active" data-target="panel-healthcare" role="tab" aria-selected="true">Healthcare &amp; Hospitals</button>
+          <button type="button" class="industry-pill-tab" data-target="panel-datacentres" role="tab" aria-selected="false">Data Centres</button>
+          <button type="button" class="industry-pill-tab" data-target="panel-manufacturing" role="tab" aria-selected="false">Manufacturing Facilities</button>
+          <button type="button" class="industry-pill-tab" data-target="panel-hospitality" role="tab" aria-selected="false">Hotels &amp; Hospitality</button>
+          <button type="button" class="industry-pill-tab" data-target="panel-commercial" role="tab" aria-selected="false">Commercial Buildings</button>
+        </div>
 
-      <!-- Panel 1: Healthcare (Active by Default) -->
-      <div id="panel-healthcare" class="industry-detail-card" role="tabpanel">
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80" alt="Hospital and sterile surgical clinical healthcare facility" class="industry-panel-img" loading="lazy">
+        <div id="panel-healthcare" class="industry-detail-card is-active" role="tabpanel">
+          <div class="industry-photo-col">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80" alt="Hospital and sterile surgical clinical healthcare facility" class="industry-panel-img" loading="lazy">
+          </div>
+                    <div class="industry-info-col">
+            <span class="industry-card-eyebrow">Hospitals</span>
+            <h3 class="industry-card-heading">Care cannot wait for a breakdown.</h3>
+            <p class="industry-card-desc">Continuous cooling, air quality and redundancy checks keep clinical spaces stable around the clock.</p>
+            <ul class="industry-points-list">
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Continuous critical-zone thermal stability for surgical environments</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Proactive chiller backup and redundancy system checks</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Automated clinical compliance records for regulatory audits</span>
+              </li>
+            </ul>
+            <a href="#request-repair" class="btn-industry-cta">
+              <span>Request Service</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">HEALTHCARE &amp; SURGICAL THEATRES</span>
-          <h3 class="industry-card-heading">Zero downtime for critical care.</h3>
-          <p class="industry-card-desc">Protecting critical patient care facilities, surgical suites, and clinical laboratories with rapid, compliant HVAC stabilization.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Priority emergency response for surgical suites &amp; ICUs</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>24/7 stabilization of chillers, AHUs &amp; sterile filtration</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Genuine Carrier parts ensuring strict healthcare compliance</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
+        <div id="panel-datacentres" class="industry-detail-card" role="tabpanel" hidden>
+          <div class="industry-photo-col">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80" alt="High density data centre server room" class="industry-panel-img" loading="lazy">
+          </div>
+          <div class="industry-info-col">
+            <span class="industry-card-eyebrow">Data Centres</span>
+            <h3 class="industry-card-heading">Protecting mission-critical uptime.</h3>
+            <p class="industry-card-desc">Preventing thermal throttling and hardware outages with rapid-response precision cooling and CRAC diagnostics.</p>
+            <ul class="industry-points-list">
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Immediate dispatch for CRAC, CRAH &amp; precision chiller faults</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Hot-aisle containment thermal stabilization &amp; redundancy checks</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Direct access to Carrier NZ critical cooling spare parts</span>
+              </li>
+            </ul>
+            <a href="#request-repair" class="btn-industry-cta">
+              <span>Request Emergency Service</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
-      </div>
-
-      <!-- Panel 2: Data Centres -->
-      <div id="panel-datacentres" class="industry-detail-card" role="tabpanel" hidden>
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80" alt="High density commercial data centre server racks" class="industry-panel-img" loading="lazy">
+        <div id="panel-manufacturing" class="industry-detail-card" role="tabpanel" hidden>
+          <div class="industry-photo-col">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80" alt="Industrial manufacturing plant and production line" class="industry-panel-img" loading="lazy">
+          </div>
+          <div class="industry-info-col">
+            <span class="industry-card-eyebrow">Manufacturing Facilities</span>
+            <h3 class="industry-card-heading">Keeping production lines moving.</h3>
+            <p class="industry-card-desc">Minimizing costly plant downtime through fast mechanical, electrical, and process-cooling emergency repairs.</p>
+            <ul class="industry-points-list">
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Urgent process chiller &amp; industrial compressor fault recovery</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Shift-aligned repairs to minimize production line interruptions</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Heavy-duty plant diagnostics by master Carrier engineers</span>
+              </li>
+            </ul>
+            <a href="#request-repair" class="btn-industry-cta">
+              <span>Request Emergency Service</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">HIGH-DENSITY DATA CENTRES</span>
-          <h3 class="industry-card-heading">Protecting server uptime and stability.</h3>
-          <p class="industry-card-desc">Safeguarding high-density server racks and mission-critical hardware against thermal excursions and unplanned downtime.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Immediate diagnosis for CRAC units and chilled water loops</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>24/7 rapid nationwide dispatch for mission-critical uptime</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Root-cause electrical &amp; refrigerant repairs to prevent trips</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
+        <div id="panel-hospitality" class="industry-detail-card" role="tabpanel" hidden>
+          <div class="industry-photo-col">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Luxury hospitality hotel lobby and suites" class="industry-panel-img" loading="lazy">
+          </div>
+          <div class="industry-info-col">
+            <span class="industry-card-eyebrow">Hotels &amp; Hospitality</span>
+            <h3 class="industry-card-heading">Guest comfort without interruption.</h3>
+            <p class="industry-card-desc">Discreet, rapid-response climate restoration for hotels, resorts, commercial kitchens, and event venues.</p>
+            <ul class="industry-points-list">
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Quiet, low-impact emergency repairs across guest floors</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Fast recovery for kitchen exhaust, VRF &amp; central hot-water plant</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>24/7 after-hours callout protecting guest satisfaction</span>
+              </li>
+            </ul>
+            <a href="#request-repair" class="btn-industry-cta">
+              <span>Request Emergency Service</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
-      </div>
-
-      <!-- Panel 3: Manufacturing -->
-      <div id="panel-manufacturing" class="industry-detail-card" role="tabpanel" hidden>
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80" alt="Industrial manufacturing plant and automated assembly lines" class="industry-panel-img" loading="lazy">
-        </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">INDUSTRIAL PLANTS &amp; PROCESSING</span>
-          <h3 class="industry-card-heading">Preventing costly thermal plant shutdowns.</h3>
-          <p class="industry-card-desc">Preventing thermal line shutdowns and equipment damage across industrial production and heavy cooling loops.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Fast turnaround on heavy industrial chillers &amp; cooling towers</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Certified Carrier master technicians for industrial plant</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Nationwide mobile service equipped with specialized tooling</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Panel 4: Commercial Buildings -->
-      <div id="panel-commercial" class="industry-detail-card" role="tabpanel" hidden>
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="Multi-storey corporate commercial towers and business centers" class="industry-panel-img" loading="lazy">
-        </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">COMMERCIAL TOWERS &amp; OFFICES</span>
-          <h3 class="industry-card-heading">Preserving tenant comfort and productivity.</h3>
-          <p class="industry-card-desc">Restoring corporate office air systems swiftly to preserve tenant comfort, productivity, and air quality.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Rapid diagnostics for central chillers, VRF systems &amp; AHUs</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Low-disruption emergency protocols keeping tenants working</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Direct access to local Carrier New Zealand parts inventory</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Panel 5: Hospitality -->
-      <div id="panel-hospitality" class="industry-detail-card" role="tabpanel" hidden>
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Premier hospitality luxury resort and hotel complex" class="industry-panel-img" loading="lazy">
-        </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">HOTELS, RESORTS &amp; VENUES</span>
-          <h3 class="industry-card-heading">Seamless 24/7 guest comfort guaranteed.</h3>
-          <p class="industry-card-desc">Delivering fast, discreet emergency climate restoration to ensure flawless 24/7 guest comfort and satisfaction.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Discreet 24/7 dispatch minimizing guest and venue disruption</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Fast resolution for guestroom VRF, chillers, and boilers</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Complete functional testing to guarantee quiet operation</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
+        <div id="panel-commercial" class="industry-detail-card" role="tabpanel" hidden>
+          <div class="industry-photo-col">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="Multi-storey commercial office tower" class="industry-panel-img" loading="lazy">
+          </div>
+          <div class="industry-info-col">
+            <span class="industry-card-eyebrow">Commercial Buildings</span>
+            <h3 class="industry-card-heading">Preserving tenant comfort and productivity.</h3>
+            <p class="industry-card-desc">Restoring corporate office air systems swiftly to preserve tenant comfort, productivity, and air quality.</p>
+            <ul class="industry-points-list">
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Rapid diagnostics for central chillers, VRF systems &amp; AHUs</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Low-disruption emergency protocols keeping tenants working</span>
+              </li>
+              <li class="industry-point-item">
+                <span class="industry-check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </span>
+                <span>Direct access to local Carrier New Zealand parts inventory</span>
+              </li>
+            </ul>
+            <a href="#request-repair" class="btn-industry-cta">
+              <span>Request Emergency Service</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
       </div>
-
-      <!-- Panel 6: Retail & Malls -->
-      <div id="panel-retail" class="industry-detail-card" role="tabpanel" hidden>
-        <div class="industry-photo-col">
-          <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1000&q=80" alt="Retail shopping centre concourse and stores" class="industry-panel-img" loading="lazy">
-        </div>
-        <div class="industry-info-col">
-          <span class="industry-card-eyebrow">RETAIL CENTRES &amp; MALLS</span>
-          <h3 class="industry-card-heading">Protecting shopper comfort and inventory.</h3>
-          <p class="industry-card-desc">Rapidly stabilizing shopping centre climate controls to protect customer footfall and temperature-sensitive stock.</p>
-          <ul class="industry-points-list">
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Urgent repairs for rooftop package units &amp; concourse AHUs</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Rapid response protecting temperature-sensitive retail stock</span>
-            </li>
-            <li class="industry-point-item">
-              <span class="industry-check-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 11 14 15 10"></polyline></svg>
-              </span>
-              <span>Factory-original Carrier compressors, fans, and valves</span>
-            </li>
-          </ul>
-          <a href="#request-repair" class="btn-industry-cta">
-            <span>Request Emergency Service</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
   <!-- ==========================================================================
        SECTION 08 · REQUEST SERVICE ENQUIRY FORM (LOCKED VISUAL REPLICA)
@@ -5572,7 +5737,7 @@
           <div class="service-card-body">
             <div>
               <h3 class="service-card-title">Air Handling Unit Upgrades</h3>
-              <p class="service-card-desc">Upgrade legacy air handling units with high-efficiency technology for cleaner air and lower running costs.</p>
+              <p class="service-card-desc">Upgrade legacy air handling units for cleaner air and lower running costs.</p>
             </div>
             <a href="#air-handling" class="service-card-link">Learn More &rarr;</a>
           </div>
@@ -5962,17 +6127,69 @@
         });
       }
 
-      industryTabs.forEach(function (tab) {
-        tab.addEventListener('mouseenter', function () {
-          switchIndustryTab(this);
+      var industryIdx = 0;
+      var industryTimer = null;
+      var industryDelayTimer = null;
+      var industrySection = document.querySelector('.section-industries, .section-industry-focus');
+      var industryVisible = false;
+
+      function stopIndustryLoop() {
+        if (industryDelayTimer) { clearTimeout(industryDelayTimer); industryDelayTimer = null; }
+        if (industryTimer) { clearInterval(industryTimer); industryTimer = null; }
+      }
+
+      function startIndustryLoop() {
+        if (industryTabs.length <= 1) return;
+        stopIndustryLoop();
+        industryDelayTimer = setTimeout(function () {
+          industryTimer = setInterval(function () {
+            industryIdx = (industryIdx + 1) % industryTabs.length;
+            switchIndustryTab(industryTabs[industryIdx]);
+          }, 2000);
+        }, 800);
+      }
+
+      industryPanels.forEach(function (panel) {
+        panel.addEventListener('mouseenter', function () {
+          stopIndustryLoop();
         });
-        tab.addEventListener('click', function () {
-          switchIndustryTab(this);
-        });
-        tab.addEventListener('focus', function () {
-          switchIndustryTab(this);
+        panel.addEventListener('mouseleave', function () {
+          if (industryVisible) startIndustryLoop();
         });
       });
+
+      industryTabs.forEach(function (tab, idx) {
+        if (tab.classList.contains('is-active')) industryIdx = idx;
+        tab.addEventListener('click', function () {
+          industryIdx = idx;
+          switchIndustryTab(this);
+          if (industryVisible) startIndustryLoop();
+        });
+        tab.addEventListener('focus', function () {
+          industryIdx = idx;
+          switchIndustryTab(this);
+          if (industryVisible) startIndustryLoop();
+        });
+      });
+
+      if (industrySection && 'IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              industryVisible = true;
+              startIndustryLoop();
+            } else {
+              industryVisible = false;
+              stopIndustryLoop();
+            }
+          });
+        }, { threshold: 0.25 });
+        obs.observe(industrySection);
+      } else {
+        industryVisible = true;
+        startIndustryLoop();
+      }
+
     });
   </script>
   <!-- Floating Bottom-Right Chatbot Widget -->
